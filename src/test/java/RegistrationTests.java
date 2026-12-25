@@ -5,11 +5,6 @@ import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Selenide.*;
 
 public class RegistrationTests {
-    // https://autotests.ai/stack/backend-java-spring/frontend-typescript-react/register
-    // data-testid="register-login-input"
-    // register-password-input
-    // confirm-password-input
-    // register-error-message
 
     @Test
     @Disabled("todo: add random username generation")
