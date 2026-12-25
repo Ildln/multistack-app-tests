@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Selenide.*;
 
-public class RegistrationTests {
+public class RegistrationTests extends TestBase {
 
     @Test
     @Disabled("todo: add random username generation")
@@ -14,8 +14,6 @@ public class RegistrationTests {
         $("[data-testid=register-password-input]").setValue("password1");
         $("[data-testid=confirm-password-input]").setValue("password1").pressEnter();
         $("[data-testid=welcome-message").shouldHave(text("Welcome, user1!"));
-
-        closeWebDriver();
     }
 
     @Test
@@ -25,7 +23,5 @@ public class RegistrationTests {
         $("[data-testid=register-password-input]").setValue("password1");
         $("[data-testid=confirm-password-input]").setValue("password1").pressEnter();
         $("[data-testid=register-error-message").shouldHave(text("Username already taken"));
-
-        closeWebDriver();
     }
 }
