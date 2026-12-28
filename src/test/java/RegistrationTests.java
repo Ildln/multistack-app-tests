@@ -7,7 +7,7 @@ import static com.codeborne.selenide.Selenide.*;
 public class RegistrationTests extends TestBase {
 
     @Test
-    @Disabled("todo: add random username generation")
+    @Disabled("todo: add random username generat")
     void successfulRegistrationTest() {
         open("/register");
         $("[data-testid=register-login-input]").setValue("user1");
